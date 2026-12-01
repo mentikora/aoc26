@@ -10,9 +10,14 @@ for (const line of lines) {
 }
 
 const sorted = new Map([...m].sort(([, a], [, b]) => b - a));
+const sortedAsArr = [...sorted.keys()]
 
-const result = [...sorted.keys()]
+const top = sortedAsArr
   .slice(0, 3)
   .reduce((acc, num) => acc * num, 1);
 
-console.log(result)
+const bottom = [...sorted.keys()]
+  .slice(sortedAsArr.length - 3, sortedAsArr.length)
+  .reduce((acc, num) => acc * num, 1);
+
+console.log(top, bottom)
