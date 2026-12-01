@@ -1,0 +1,28 @@
+{
+  "name": "aoc26",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mentikora/aoc26#readme",
+  "bugs": {
+    "url": "https://github.com/mentikora/aoc26/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mentikora/aoc26.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "watch": "cd day1 && tsc-watch --project .. --onSuccess \"node ../dist/day1/day1.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "devDependencies": {
+    "tsc-watch": "^7.2.1",
+    "typescript": "6.0.3"
+  }
+}
